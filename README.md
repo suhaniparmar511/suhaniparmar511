@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Suhani Parmar! 👋
 
-<!--
-**suhaniparmar511/suhaniparmar511** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Engineering Student | Software Developer
 
-Here are some ideas to get you started:
+I'm passionate about building innovative web applications, mobile applications, and AI-powered solutions. I enjoy solving real-world problems through technology and continuously exploring new tools and frameworks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Interested in Full-Stack Development and AI/ML.
+- 🌱 Continuously learning modern technologies.
+- 💻 Building practical projects using React.js, Node.js, Python, and Flutter.
+- 🤝 Open to internships, collaborations, and learning opportunities.
+
+### 🛠️ Technical Skills
+
+**Languages:** Python | Java | C | JavaScript | Dart
+
+**Frontend:** React.js | HTML | CSS | Tailwind CSS | Bootstrap
+
+**Backend:** Node.js | Express.js | FastAPI | REST APIs
+
+**Database:** MongoDB | MySQL | Firebase
+
+**Mobile:** Flutter | Dart
+
+**AI/ML:** Python | OpenCV | Machine Learning
+
+**Tools:** Git | GitHub | Figma
+
+### 🚀 Featured Projects
+
+- 🍎 AI Food Nutrition Analyzer
+- 💇 Salon Management Portal
+- 📱 Matrimony Application
+- 📊 Smart Backlog Detection
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/suhaniparmar511
+- LinkedIn: https://www.linkedin.com/in/parmarsuhani/
+
+---
+
+⭐ Always learning, building, and growing!
