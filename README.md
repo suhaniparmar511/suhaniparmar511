@@ -17,24 +17,23 @@ I'm passionate about building innovative web applications, mobile applications, 
 
 **Backend:** Node.js | Express.js | FastAPI | REST APIs
 
-**Database:** MongoDB | MySQL | Firebase
+**Database:** MongoDB | Firebase
 
 **Mobile:** Flutter | Dart
 
 **AI/ML:** Python | OpenCV | Machine Learning
 
-**Tools:** Git | GitHub | Figma
+**Tools:** Git | GitHub
 
 ### 🚀 Featured Projects
 
+- 🛟 IndiaHelpDesk
 - 🍎 AI Food Nutrition Analyzer
-- 💇 Salon Management Portal
-- 📱 Matrimony Application
 - 📊 Smart Backlog Detection
+- 📱 Matrimony Application
+- 💇 Salon Management Portal
 
 ### 📫 Connect With Me
-
-- GitHub: https://github.com/suhaniparmar511
 - LinkedIn: https://www.linkedin.com/in/parmarsuhani/
 
 ---
